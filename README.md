@@ -37,3 +37,15 @@ These insights empower stakeholders with key business metrics, enabling strategi
 ## 📜 License
 
 This project is licensed under the [MIT License](LICENSE). You are free to use, modify, project with proper attribution.
+
+## 🌟 About Me
+
+Hi there! I'm Bilal Ahmad Khan, a Computer Science graduate
+and Data Analyst passionate about SQL, Python, and Data Analytics.
+
+I'm currently working on projects to strengthen my skills
+in Data Warehousing, SQL, and Business Intelligence.
+
+Let's connect!
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)] https://www.linkedin.com/in/bilal-ahmad-khan-42a930232/
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bilal011102@gmail.com)
